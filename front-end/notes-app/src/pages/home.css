@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.home{
+    
+    justify-content: center;
+    align-items: center;
+    height: 85vh;
+    overflow-x: scroll;
+
+}
+.home .full-content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* instead of grid-column */
+  gap: 10px;
+  padding: 10px;
+}
+
+.add-btn{
+    position: absolute;
+    bottom: 50px;
+    right: 50px;
+}

@@ -1,0 +1,34 @@
+.full-nav{
+    background-color: white;
+    height: 100px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    position: sticky;
+    top: 0;
+}
+.full-nav a{
+    padding: 5px;
+    width: 60px;
+    text-align: center;
+    border-radius: 20px;
+    border: 2px solid black;
+}
+.full-nav a:hover{
+    background-color: black;
+    color: white;
+}
+.full-nav input{
+    background-color: white;
+    height: 30%;
+    width: 40%;
+    border-radius: 20px;
+    border: 2px solid black;
+    justify-content: center;
+    color: black;
+    text-align: center;
+}
+h2{
+    color: black;
+}
